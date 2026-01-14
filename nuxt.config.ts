@@ -2,9 +2,14 @@
 export default defineNuxtConfig({
   modules: [
     '@nuxt/eslint',
-    '@nuxt/ui'
+    '@nuxt/ui',
+    '@nuxt/content'
   ],
-
+  content: {
+    experimental: {
+      nativeSqlite: true
+    }
+  },
   devtools: {
     enabled: true
   },

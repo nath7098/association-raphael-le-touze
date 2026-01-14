@@ -1,0 +1,18 @@
+title: "Raphaël Le Touze"
+
+paragraphs:
+  - "Cavalier depuis son plus jeune âge, Raphaël a développé une passion profonde pour l'équitation et une relation privilégiée avec ses chevaux. Son parcours est marqué par une progression constante et une détermination sans faille."
+  - "Régulièrement récompensé en compétitions officielles, Raphaël allie technique, sensibilité et respect du cheval pour atteindre l'excellence sportive. Chaque compétition est le fruit d'un travail acharné et d'une préparation rigoureuse."
+
+highlights:
+  - icon: "i-lucide-award"
+    title: "Palmarès"
+    description: "Multiples podiums en compétitions régionales et nationales"
+
+  - icon: "i-lucide-calendar"
+    title: "Engagement"
+    description: "Participation régulière aux circuits de compétition officiels"
+
+  - icon: "i-lucide-trending-up"
+    title: "Progression"
+    description: "Évolution constante vers des niveaux de compétition plus élevés"

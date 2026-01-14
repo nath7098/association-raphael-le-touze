@@ -1,0 +1,33 @@
+title: "Pourquoi soutenir notre projet ?"
+description: "L'équitation de compétition implique des coûts importants : acquisition et entretien des chevaux, frais vétérinaires, déplacements vers les compétitions, entraînements spécialisés, matériel de qualité..."
+
+categories:
+  - icon: "i-lucide-sparkles"
+    title: "Les chevaux"
+    description: "Acquisition, pension, soins vétérinaires, maréchalerie et alimentation adaptée pour des athlètes d'exception."
+
+  - icon: "i-lucide-map-pin"
+    title: "Les déplacements"
+    description: "Transport des chevaux, hébergement, frais d'engagement aux compétitions nationales et régionales."
+
+  - icon: "i-lucide-graduation-cap"
+    title: "La formation"
+    description: "Entraînements avec des professionnels, stages de perfectionnement et préparation mentale du cavalier."
+
+conclusion: "Votre soutien permet à Raphaël de poursuivre son rêve et de faire briller l'équitation française 🇫🇷"
+
+cta:
+  title: "Rejoignez l'aventure"
+  description: "Chaque contribution compte et nous permet de continuer à progresser. Ensemble, soutenons l'excellence équestre."
+  links:
+    - label: "Faire un don"
+      to: "/soutenir"
+      icon: "i-lucide-heart"
+      size: "xl"
+      color: "success"
+    - label: "En savoir plus"
+      to: "/projet"
+      trailingIcon: "i-lucide-arrow-right"
+      size: "xl"
+      color: "neutral"
+      variant: "outline"

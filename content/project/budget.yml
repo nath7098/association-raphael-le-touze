@@ -1,0 +1,22 @@
+title: "Les Enjeux Financiers"
+description: "L'équitation de compétition représente un investissement conséquent. La transparence sur les besoins est essentielle pour notre association."
+
+recurring:
+  title: "Coûts récurrents"
+  items:
+    - "Pension et soins des chevaux"
+    - "Frais vétérinaires et maréchalerie"
+    - "Alimentation et compléments"
+    - "Entraînements et coaching"
+
+occasional:
+  title: "Coûts ponctuels"
+  items:
+    - "Frais d'engagement aux compétitions"
+    - "Transport des chevaux (van, essence)"
+    - "Hébergement lors des déplacements"
+    - "Matériel et équipements de compétition"
+
+alert:
+  title: "Transparence totale"
+  description: "Chaque don reçu est utilisé exclusivement pour le développement du projet sportif de Raphaël. Nous nous engageons à une gestion rigoureuse et transparente des fonds."

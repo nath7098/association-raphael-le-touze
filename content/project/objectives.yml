@@ -1,0 +1,31 @@
+title: "Objectifs 2025"
+description: "Des ambitions claires pour continuer à progresser et à représenter l'équitation française."
+
+items:
+  - icon: "i-lucide-trophy"
+    title: "Compétitions"
+    description: "Participer à au moins 10 compétitions officielles sur le circuit régional et national, avec pour objectif de décrocher des places sur le podium."
+
+  - icon: "i-lucide-graduation-cap"
+    title: "Formation"
+    description: "Suivre des stages de perfectionnement avec des cavaliers professionnels pour améliorer la technique et la préparation mentale."
+
+  - icon: "i-lucide-users"
+    title: "Communauté"
+    description: "Développer une communauté de supporters et de partenaires engagés pour soutenir durablement le projet sportif."
+
+cta:
+  title: "Soutenez ce projet ambitieux"
+  description: "Votre contribution permet à Raphaël de poursuivre son rêve et de représenter l'équitation française avec fierté."
+  links:
+    - label: "Faire un don"
+      to: "/soutenir"
+      icon: "i-lucide-heart"
+      size: "xl"
+      color: "success"
+    - label: "Retour à l'accueil"
+      to: "/"
+      trailingIcon: "i-lucide-arrow-right"
+      size: "xl"
+      color: "neutral"
+      variant: "outline"

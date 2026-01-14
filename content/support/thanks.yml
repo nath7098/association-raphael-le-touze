@@ -1,0 +1,19 @@
+title: "Merci pour votre soutien"
+description: "Chaque contribution, quelle qu'elle soit, nous permet d'avancer et de poursuivre ce rêve sportif. Grâce à vous, Raphaël peut continuer à s'entraîner, à progresser et à représenter l'équitation française avec fierté."
+tagline: "Ensemble, faisons galoper ce projet vers l'excellence 🏇"
+
+cta:
+  title: "Prêt à nous rejoindre ?"
+  description: "Votre soutien fait toute la différence."
+  links:
+    - label: "Faire un don maintenant"
+      icon: "i-lucide-heart"
+      size: "xl"
+      color: "success"
+      target: "_blank"
+    - label: "Découvrir le projet"
+      to: "/projet"
+      trailingIcon: "i-lucide-arrow-right"
+      size: "xl"
+      color: "neutral"
+      variant: "outline"
