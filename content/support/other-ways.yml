@@ -1,0 +1,27 @@
+title: "Autres façons de nous soutenir"
+description: "Votre soutien ne passe pas uniquement par les dons financiers. Voici d'autres manières de contribuer au projet."
+
+ways:
+  - icon: "i-lucide-share-2"
+    title: "Partager notre projet"
+    description: "Parlez de nous autour de vous, sur les réseaux sociaux, dans vos clubs équestres. Plus nous sommes visibles, plus nous pouvons mobiliser de soutiens."
+    actions:
+      - icon: "i-lucide-facebook"
+        label: "Facebook"
+      - icon: "i-lucide-twitter"
+        label: "Twitter"
+      - icon: "i-lucide-linkedin"
+        label: "LinkedIn"
+
+  - icon: "i-lucide-handshake"
+    title: "Devenir partenaire"
+    description: "Vous êtes une entreprise, un club équestre, ou une organisation ? Nous recherchons des partenaires pour soutenir le projet sur le long terme."
+    note: "Pour toute demande de partenariat, contactez-nous directement."
+
+  - icon: "i-lucide-users"
+    title: "Suivre nos actualités"
+    description: "Restez informés de nos compétitions, résultats et actualités. Votre engagement et vos encouragements sont précieux pour Raphaël."
+
+  - icon: "i-lucide-message-circle"
+    title: "Encourager Raphaël"
+    description: "Un message de soutien, un encouragement lors des compétitions, une présence lors des événements : chaque geste compte."

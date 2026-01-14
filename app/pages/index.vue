@@ -1,8 +1,34 @@
-<script setup>
+<script setup lang="ts">
+// Récupération de toutes les données de contenu pour la page d'accueil
+const { data: siteConfigRaw } = await useAsyncData('site-config', () =>
+  queryCollection('config').where("stem", "=", "config/site").first()
+)
+const siteConfig = computed(() => siteConfigRaw.value?.meta)
+
+const { data: heroDataRaw } = await useAsyncData('home-hero', () =>
+  queryCollection('home').where("stem", "=", "home/hero").first()
+)
+const heroData = computed(() => heroDataRaw.value?.meta)
+
+const { data: aboutDataRaw } = await useAsyncData('home-about', () =>
+  queryCollection('home').where("stem", "=", "home/about").first()
+)
+const aboutData = computed(() => aboutDataRaw.value?.meta)
+
+const { data: valuesDataRaw } = await useAsyncData('home-values', () =>
+  queryCollection('home').where("stem", "=", "home/values").first()
+)
+const valuesData = computed(() => valuesDataRaw.value?.meta)
+
+const { data: supportDataRaw } = await useAsyncData('home-support', () =>
+  queryCollection('home').where("stem", "=", "home/support").first()
+)
+const supportData = computed(() => supportDataRaw.value?.meta)
+
 useSeoMeta({
   title: 'Accueil | Au grand galop – Le Touze Raphaël',
-  description: 'Soutenez Raphaël Le Touze, cavalier de compétition officielle. Ensemble, faisons avancer l\'excellence équestre française.',
-  ogImage: '/img/img_2.png'
+  description: siteConfig.value?.description,
+  ogImage: siteConfig.value?.images.portrait
 })
 </script>
 
@@ -10,26 +36,14 @@ useSeoMeta({
   <div>
     <!-- Hero Section -->
     <UPageHero
-      title="Au grand galop"
-      description="Soutenir l'excellence équestre française"
-      :links="[{
-        label: 'Soutenir le projet',
-        to: '/soutenir',
-        icon: 'i-lucide-heart',
-        size: 'xl',
-        color: 'success'
-      }, {
-        label: 'Découvrir le projet',
-        to: '/projet',
-        trailingIcon: 'i-lucide-arrow-right',
-        size: 'xl',
-        color: 'neutral',
-        variant: 'outline'
-      }]"
+      v-if="heroData"
+      :title="heroData.title"
+      :description="heroData.description"
+      :links="heroData.links"
     >
       <template #headline>
         <UBadge
-          label="Cavalier de compétition officielle"
+          :label="heroData.badge"
           color="primary"
           variant="subtle"
           size="md"
@@ -38,9 +52,10 @@ useSeoMeta({
 
       <div class="absolute inset-0 -z-10">
         <img
-          src="/img/img_1.png"
-          alt="Raphaël Le Touze en compétition"
-          class="w-full h-full object-cover object-top opacity-20 dark:opacity-10"
+          :src="siteConfig?.images.hero"
+          :alt="siteConfig?.images.heroAlt"
+          class="w-full h-full object-cover opacity-20 dark:opacity-10"
+          :style="`object-position: ${heroData.imagePosition}`"
         />
         <div class="absolute inset-0 bg-gradient-to-b from-transparent via-background/80 to-background" />
       </div>
@@ -48,37 +63,36 @@ useSeoMeta({
 
     <!-- Section Présentation -->
     <UPageSection
+      v-if="aboutData"
       id="about"
-      class="bg-muted/30"
+      class="bg-blue-50/30 dark:bg-muted/30"
     >
       <UContainer>
         <div class="grid lg:grid-cols-2 gap-12 items-center">
           <div class="order-2 lg:order-1">
             <h2 class="text-4xl font-bold mb-6">
-              Raphaël Le Touze
+              {{ aboutData.title }}
             </h2>
-            <p class="text-lg text-muted mb-6 leading-relaxed">
-              Cavalier passionné et engagé, Raphaël Le Touze participe régulièrement à des compétitions équestres officielles
-              où il se distingue par sa technique, son engagement et sa relation privilégiée avec ses chevaux.
-            </p>
-            <p class="text-lg text-muted mb-8 leading-relaxed">
-              Chaque compétition représente des mois d'entraînement intensif, une préparation minutieuse des chevaux,
-              et un investissement considérable. C'est un projet sportif ambitieux qui nécessite le soutien de partenaires
-              et de donateurs pour continuer à progresser et à représenter l'équitation française.
+            <p
+              v-for="(paragraph, index) in aboutData.paragraphs"
+              :key="index"
+              class="text-lg text-muted mb-6 leading-relaxed"
+            >
+              {{ paragraph }}
             </p>
             <UButton
-              to="/projet"
-              label="En savoir plus sur le projet"
-              trailingIcon="i-lucide-arrow-right"
-              size="lg"
-              color="primary"
-              variant="outline"
+              :to="aboutData.cta.to"
+              :label="aboutData.cta.label"
+              :trailing-icon="aboutData.cta.trailingIcon"
+              :size="aboutData.cta.size"
+              :color="aboutData.cta.color"
+              :variant="aboutData.cta.variant"
             />
           </div>
           <div class="order-1 lg:order-2">
             <img
-              src="/img/img_3.png"
-              alt="Raphaël avec son cheval"
+              :src="siteConfig?.images.withHorse"
+              :alt="siteConfig?.images.withHorseAlt"
               class="rounded-2xl shadow-2xl w-full aspect-[3/4] object-cover"
             />
           </div>
@@ -88,115 +102,59 @@ useSeoMeta({
 
     <!-- Section Valeurs -->
     <UPageSection
+      v-if="valuesData"
       id="values"
-      title="Nos valeurs"
-      description="L'équitation de haut niveau au service de l'excellence sportive"
-      :features="[{
-        icon: 'i-lucide-trophy',
-        title: 'Performance',
-        description: 'Viser l\'excellence dans chaque compétition, avec rigueur et détermination pour atteindre les plus hauts niveaux.'
-      }, {
-        icon: 'i-lucide-target',
-        title: 'Engagement',
-        description: 'Un investissement total, jour après jour, pour progresser et repousser ses limites dans la discipline équestre.'
-      }, {
-        icon: 'i-lucide-heart',
-        title: 'Respect du cheval',
-        description: 'Une relation basée sur la confiance, le bien-être animal et le respect profond de nos partenaires équins.'
-      }, {
-        icon: 'i-lucide-award',
-        title: 'Excellence sportive',
-        description: 'Représenter dignement l\'équitation française et promouvoir les valeurs du sport de haut niveau.'
-      }]"
+      :title="valuesData.title"
+      :description="valuesData.description"
+      :features="valuesData.items"
     />
 
     <!-- Section Pourquoi soutenir -->
     <UPageSection
+      v-if="supportData"
       id="support"
-      class="bg-muted/30"
+      class="bg-amber-50/20 dark:bg-muted/30"
     >
       <UContainer>
         <div class="max-w-3xl mx-auto text-center mb-12">
           <h2 class="text-4xl font-bold mb-6">
-            Pourquoi soutenir notre projet ?
+            {{ supportData.title }}
           </h2>
           <p class="text-lg text-muted leading-relaxed">
-            L'équitation de compétition implique des coûts importants : acquisition et entretien des chevaux,
-            frais vétérinaires, déplacements vers les compétitions, entraînements spécialisés, matériel de qualité...
+            {{ supportData.description }}
           </p>
         </div>
 
         <div class="grid md:grid-cols-3 gap-8 mb-12">
-          <UCard>
+          <UCard v-for="(category, index) in supportData.categories" :key="index">
             <template #header>
               <div class="flex items-center gap-3">
                 <div class="p-3 rounded-lg bg-primary/10">
-                  <UIcon name="i-lucide-horseback-riding" class="w-6 h-6 text-primary" />
+                  <UIcon :name="category.icon" class="w-6 h-6 text-primary" />
                 </div>
-                <h3 class="font-semibold text-lg">Les chevaux</h3>
+                <h3 class="font-semibold text-lg">{{ category.title }}</h3>
               </div>
             </template>
             <p class="text-muted">
-              Acquisition, pension, soins vétérinaires, maréchalerie et alimentation adaptée pour des athlètes d'exception.
-            </p>
-          </UCard>
-
-          <UCard>
-            <template #header>
-              <div class="flex items-center gap-3">
-                <div class="p-3 rounded-lg bg-primary/10">
-                  <UIcon name="i-lucide-map-pin" class="w-6 h-6 text-primary" />
-                </div>
-                <h3 class="font-semibold text-lg">Les déplacements</h3>
-              </div>
-            </template>
-            <p class="text-muted">
-              Transport des chevaux, hébergement, frais d'engagement aux compétitions nationales et régionales.
-            </p>
-          </UCard>
-
-          <UCard>
-            <template #header>
-              <div class="flex items-center gap-3">
-                <div class="p-3 rounded-lg bg-primary/10">
-                  <UIcon name="i-lucide-graduation-cap" class="w-6 h-6 text-primary" />
-                </div>
-                <h3 class="font-semibold text-lg">La formation</h3>
-              </div>
-            </template>
-            <p class="text-muted">
-              Entraînements avec des professionnels, stages de perfectionnement et préparation mentale du cavalier.
+              {{ category.description }}
             </p>
           </UCard>
         </div>
 
         <div class="text-center">
           <p class="text-xl font-semibold mb-8">
-            Votre soutien permet à Raphaël de poursuivre son rêve et de faire briller l'équitation française 🇫🇷
+            {{ supportData.conclusion }}
           </p>
         </div>
       </UContainer>
     </UPageSection>
 
     <!-- CTA Final -->
-    <UPageSection>
+    <UPageSection v-if="supportData?.cta">
       <UPageCTA
-        title="Rejoignez l'aventure"
-        description="Chaque contribution compte et nous permet de continuer à progresser. Ensemble, soutenons l'excellence équestre."
-        :links="[{
-          label: 'Faire un don',
-          to: '/soutenir',
-          icon: 'i-lucide-heart',
-          size: 'xl',
-          color: 'success'
-        }, {
-          label: 'En savoir plus',
-          to: '/projet',
-          trailingIcon: 'i-lucide-arrow-right',
-          size: 'xl',
-          color: 'neutral',
-          variant: 'outline'
-        }]"
+        :title="supportData.cta.title"
+        :description="supportData.cta.description"
+        :links="supportData.cta.links"
       />
     </UPageSection>
   </div>

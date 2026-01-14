@@ -1,0 +1,13 @@
+title: "Raphaël Le Touze"
+
+paragraphs:
+  - "Cavalier passionné et engagé, Raphaël Le Touze participe régulièrement à des compétitions équestres officielles où il se distingue par sa technique, son engagement et sa relation privilégiée avec ses chevaux."
+  - "Chaque compétition représente des mois d'entraînement intensif, une préparation minutieuse des chevaux, et un investissement considérable. C'est un projet sportif ambitieux qui nécessite le soutien de partenaires et de donateurs pour continuer à progresser et à représenter l'équitation française."
+
+cta:
+  label: "En savoir plus sur le projet"
+  trailingIcon: "i-lucide-arrow-right"
+  size: "lg"
+  color: "primary"
+  variant: "outline"
+  to: "/projet"

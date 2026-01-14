@@ -1,0 +1,16 @@
+title: "Faites un don en ligne"
+description: "Votre soutien financier est essentiel pour permettre à Raphaël de poursuivre son parcours sportif et de représenter l'équitation française en compétition."
+
+info: "Les dons sont collectés de manière sécurisée via la plateforme HelloAsso, spécialisée dans le financement associatif."
+
+button:
+  label: "Faire un don sur HelloAsso"
+  icon: "i-lucide-external-link"
+  size: "xl"
+  color: "success"
+
+note: "Vous serez redirigé vers une page sécurisée"
+
+alert:
+  title: "Don sécurisé et défiscalisable"
+  description: "HelloAsso garantit la sécurité de vos transactions. En tant qu'association, vos dons peuvent être éligibles à une réduction fiscale."

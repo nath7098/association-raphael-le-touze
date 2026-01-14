@@ -1,0 +1,19 @@
+title: "À quoi servent vos dons ?"
+description: "Nous nous engageons à une totale transparence dans l'utilisation des fonds. Chaque euro est investi directement dans le projet sportif de Raphaël."
+
+categories:
+  - icon: "i-lucide-sparkles"
+    title: "Chevaux"
+    description: "Soins, alimentation, vétérinaire, maréchalerie"
+
+  - icon: "i-lucide-car"
+    title: "Déplacements"
+    description: "Transport, hébergement, frais de route"
+
+  - icon: "i-lucide-trophy"
+    title: "Compétitions"
+    description: "Frais d'engagement, licences"
+
+  - icon: "i-lucide-graduation-cap"
+    title: "Formation"
+    description: "Stages, coaching, entraînements"

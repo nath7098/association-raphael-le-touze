@@ -26,7 +26,8 @@ useSeoMeta({
 
 const navigation = [{
   label: 'Accueil',
-  to: '/'
+  to: '/',
+  exact: true
 }, {
   label: 'Le Projet',
   to: '/projet'
@@ -39,7 +40,7 @@ const navigation = [{
 <template>
   <UApp>
     <UHeader>
-      <template #left>
+      <template #title>
         <NuxtLink to="/" class="flex items-center gap-3">
           <div class="flex items-center gap-2">
             <span class="text-2xl">🏇</span>
@@ -51,9 +52,7 @@ const navigation = [{
         </NuxtLink>
       </template>
 
-      <template #center>
-        <UHeaderLinks :links="navigation" />
-      </template>
+      <UNavigationMenu :items="navigation" variant="link" color="success" />
 
       <template #right>
         <UButton

@@ -1,0 +1,30 @@
+title: "Au grand galop – Le Touze Raphaël"
+subtitle: "Association sportive équestre"
+description: "Soutenez Raphaël Le Touze, cavalier de compétition officielle. Ensemble, faisons avancer l'excellence équestre française."
+
+# Liens et contact
+helloAssoUrl: "https://www.helloasso.com/associations/au-grand-galop-le-touze-raphael"
+
+# Images principales
+images:
+  hero: "/img/img_1.png"
+  heroAlt: "Raphaël Le Touze en compétition"
+  portrait: "/img/img_2.png"
+  portraitAlt: "Raphaël Le Touze avec ses récompenses"
+  withHorse: "/img/img_3.png"
+  withHorseAlt: "Raphaël avec son cheval"
+
+# Métadonnées SEO
+seo:
+  ogImage: "/img/img_2.png"
+  twitterCard: "summary_large_image"
+
+# Navigation
+navigation:
+  - label: "Accueil"
+    to: "/"
+    exact: true
+  - label: "Le Projet"
+    to: "/projet"
+  - label: "Soutenir"
+    to: "/soutenir"

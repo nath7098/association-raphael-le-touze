@@ -1,0 +1,19 @@
+title: "Nos valeurs"
+description: "L'équitation de haut niveau au service de l'excellence sportive"
+
+items:
+  - icon: "i-lucide-trophy"
+    title: "Performance"
+    description: "Viser l'excellence dans chaque compétition, avec rigueur et détermination pour atteindre les plus hauts niveaux."
+
+  - icon: "i-lucide-target"
+    title: "Engagement"
+    description: "Un investissement total, jour après jour, pour progresser et repousser ses limites dans la discipline équestre."
+
+  - icon: "i-lucide-heart"
+    title: "Respect du cheval"
+    description: "Une relation basée sur la confiance, le bien-être animal et le respect profond de nos partenaires équins."
+
+  - icon: "i-lucide-award"
+    title: "Excellence sportive"
+    description: "Représenter dignement l'équitation française et promouvoir les valeurs du sport de haut niveau."

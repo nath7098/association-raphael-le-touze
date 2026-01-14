@@ -1,0 +1,19 @@
+title: "Au grand galop"
+description: "Soutenir l'excellence équestre française"
+badge: "Cavalier de compétition officielle"
+
+# Position de l'image de fond
+imagePosition: "center -175px"
+
+links:
+  - label: "Soutenir le projet"
+    to: "/soutenir"
+    icon: "i-lucide-heart"
+    size: "xl"
+    color: "success"
+  - label: "Découvrir le projet"
+    to: "/projet"
+    trailingIcon: "i-lucide-arrow-right"
+    size: "xl"
+    color: "neutral"
+    variant: "outline"
