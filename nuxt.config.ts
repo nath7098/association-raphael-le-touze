@@ -3,11 +3,20 @@ export default defineNuxtConfig({
   modules: [
     '@nuxt/eslint',
     '@nuxt/ui',
-    '@nuxt/content'
+    '@nuxt/content',
+    'nuxt-studio'
   ],
   content: {
     experimental: {
       nativeSqlite: true
+    }
+  },
+  studio: {
+    repository: {
+      provider: 'github',
+      owner: 'nath7098',
+      repo: 'https://github.com/nath7098/association-raphael-le-touze',
+      branch: 'main'
     }
   },
   devtools: {
