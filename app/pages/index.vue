@@ -40,7 +40,8 @@ useSeoMeta({
         <img
           src="/img/img_1.png"
           alt="Raphaël Le Touze en compétition"
-          class="w-full h-full object-cover object-top opacity-20 dark:opacity-10"
+          class="w-full h-full object-cover opacity-20 dark:opacity-10"
+          style="object-position: center -175px"
         />
         <div class="absolute inset-0 bg-gradient-to-b from-transparent via-background/80 to-background" />
       </div>
