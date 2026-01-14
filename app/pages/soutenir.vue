@@ -27,7 +27,7 @@ const helloAssoUrl = 'https://www.helloasso.com/associations/au-grand-galop-le-t
     </UPageHero>
 
     <!-- Section CTA Principal HelloAsso -->
-    <UPageSection id="donate" class="bg-primary/5">
+    <UPageSection id="donate" class="bg-amber-50/40 dark:bg-primary/5">
       <UContainer>
         <div class="max-w-3xl mx-auto text-center">
           <div class="mb-8">
@@ -92,7 +92,7 @@ const helloAssoUrl = 'https://www.helloasso.com/associations/au-grand-galop-le-t
             <UCard>
               <div class="text-center">
                 <div class="p-4 rounded-full bg-primary/10 w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                  <UIcon name="i-lucide-horseback-riding" class="w-8 h-8 text-primary" />
+                  <UIcon name="i-lucide-sparkles" class="w-8 h-8 text-primary" />
                 </div>
                 <h3 class="font-semibold text-lg mb-2">Chevaux</h3>
                 <p class="text-sm text-muted">
@@ -142,7 +142,7 @@ const helloAssoUrl = 'https://www.helloasso.com/associations/au-grand-galop-le-t
     </UPageSection>
 
     <!-- Section Autres moyens de soutien -->
-    <UPageSection id="other-ways" class="bg-muted/30">
+    <UPageSection id="other-ways" class="bg-blue-50/30 dark:bg-muted/30">
       <UContainer>
         <div class="max-w-4xl mx-auto">
           <h2 class="text-4xl font-bold mb-6 text-center">
@@ -257,7 +257,7 @@ const helloAssoUrl = 'https://www.helloasso.com/associations/au-grand-galop-le-t
     </UPageSection>
 
     <!-- CTA Final -->
-    <UPageSection class="bg-muted/30">
+    <UPageSection class="bg-amber-50/20 dark:bg-muted/30">
       <UPageCTA
         title="Prêt à nous rejoindre ?"
         description="Votre soutien fait toute la différence."

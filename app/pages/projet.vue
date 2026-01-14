@@ -68,7 +68,7 @@ useSeoMeta({
     </UPageSection>
 
     <!-- Section Parcours avec photo -->
-    <UPageSection id="parcours" class="bg-muted/30">
+    <UPageSection id="parcours" class="bg-blue-50/30 dark:bg-muted/30">
       <UContainer>
         <div class="grid lg:grid-cols-2 gap-12 items-center">
           <div>
@@ -203,7 +203,7 @@ useSeoMeta({
     </UPageSection>
 
     <!-- Section Objectifs 2025 -->
-    <UPageSection id="objectives" class="bg-muted/30">
+    <UPageSection id="objectives" class="bg-amber-50/20 dark:bg-muted/30">
       <UContainer>
         <div class="max-w-4xl mx-auto">
           <h2 class="text-4xl font-bold mb-6 text-center">

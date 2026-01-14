@@ -50,7 +50,7 @@ useSeoMeta({
     <!-- Section Présentation -->
     <UPageSection
       id="about"
-      class="bg-muted/30"
+      class="bg-blue-50/30 dark:bg-muted/30"
     >
       <UContainer>
         <div class="grid lg:grid-cols-2 gap-12 items-center">
@@ -114,7 +114,7 @@ useSeoMeta({
     <!-- Section Pourquoi soutenir -->
     <UPageSection
       id="support"
-      class="bg-muted/30"
+      class="bg-amber-50/20 dark:bg-muted/30"
     >
       <UContainer>
         <div class="max-w-3xl mx-auto text-center mb-12">
@@ -132,7 +132,7 @@ useSeoMeta({
             <template #header>
               <div class="flex items-center gap-3">
                 <div class="p-3 rounded-lg bg-primary/10">
-                  <UIcon name="i-lucide-horseback-riding" class="w-6 h-6 text-primary" />
+                  <UIcon name="i-lucide-sparkles" class="w-6 h-6 text-primary" />
                 </div>
                 <h3 class="font-semibold text-lg">Les chevaux</h3>
               </div>
