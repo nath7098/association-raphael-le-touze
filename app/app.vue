@@ -32,6 +32,9 @@ const navigation = [{
   label: 'Le Projet',
   to: '/projet'
 }, {
+  label: 'Nos Soutiens',
+  to: '/sponsors'
+}, {
   label: 'Soutenir',
   to: '/soutenir'
 }]
@@ -89,6 +92,9 @@ const navigation = [{
         <div class="flex flex-col gap-2 text-right">
           <NuxtLink to="/projet" class="text-sm hover:text-primary transition-colors">
             Le Projet
+          </NuxtLink>
+          <NuxtLink to="/sponsors" class="text-sm hover:text-primary transition-colors">
+            Nos Soutiens
           </NuxtLink>
           <NuxtLink to="/soutenir" class="text-sm hover:text-primary transition-colors">
             Soutenir l'association

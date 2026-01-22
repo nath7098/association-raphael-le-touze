@@ -17,6 +17,10 @@ export default defineContentConfig({
     support: defineCollection({
       type: 'data',
       source: 'support/**'
+    }),
+    sponsors: defineCollection({
+      type: 'data',
+      source: 'sponsors/**'
     })
   }
 })

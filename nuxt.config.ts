@@ -28,6 +28,7 @@ export default defineNuxtConfig({
   routeRules: {
     '/': { prerender: true },
     '/projet': { prerender: true },
+    '/sponsors': { prerender: true },
     '/soutenir': { prerender: true }
   },
 

@@ -1,0 +1,66 @@
+title: "Nos Soutiens"
+description: "Merci à tous ceux qui rendent cette aventure possible"
+badge: "Un immense merci"
+
+intro:
+  title: "Ensemble, nous allons plus loin"
+  description: "Chaque partenaire, chaque soutien, chaque encouragement compte. Grâce à vous, Raphaël peut poursuivre son rêve et représenter l'excellence équestre française. Cette page est dédiée à tous ceux qui croient en ce projet."
+
+# Liste des sponsors/partenaires (pour le bandeau défilant)
+sponsors:
+  - name: "Famille Le Touze"
+    type: "Soutien familial"
+  - name: "Centre Équestre du Vallon"
+    type: "Partenaire équestre"
+  - name: "Écurie des Champions"
+    type: "Partenaire équestre"
+  - name: "Sellerie du Cavalier"
+    type: "Équipementier"
+  - name: "Cabinet Vétérinaire Équin"
+    type: "Santé animale"
+  - name: "Transport Équestre Express"
+    type: "Logistique"
+  - name: "Maréchalerie Martin"
+    type: "Maréchal-ferrant"
+  - name: "Alimentation Équine Pro"
+    type: "Nutrition"
+
+# Catégories de soutiens
+categories:
+  - title: "Partenaires Officiels"
+    icon: "i-lucide-star"
+    description: "Nos partenaires qui soutiennent activement le projet"
+    items:
+      - name: "Centre Équestre du Vallon"
+        description: "Partenaire d'entraînement et de préparation"
+      - name: "Sellerie du Cavalier"
+        description: "Équipements et matériel de compétition"
+
+  - title: "Soutiens Techniques"
+    icon: "i-lucide-wrench"
+    description: "Les professionnels qui accompagnent Raphaël au quotidien"
+    items:
+      - name: "Cabinet Vétérinaire Équin"
+        description: "Suivi santé des chevaux"
+      - name: "Maréchalerie Martin"
+        description: "Soins des pieds et ferrure"
+      - name: "Transport Équestre Express"
+        description: "Déplacements vers les compétitions"
+
+  - title: "Soutiens Familiaux & Amis"
+    icon: "i-lucide-heart"
+    description: "Le cercle proche qui croit en ce rêve depuis le début"
+    items:
+      - name: "Famille Le Touze"
+        description: "Soutien inconditionnel depuis toujours"
+      - name: "Les amis du club"
+        description: "Encouragements et présence aux compétitions"
+
+thanks:
+  title: "Vous aussi, rejoignez l'aventure"
+  description: "Que vous soyez un particulier, une entreprise ou une organisation, votre soutien peut faire la différence. Ensemble, faisons briller l'équitation française !"
+  cta:
+    label: "Devenir soutien"
+    to: "/soutenir"
+    icon: "i-lucide-heart"
+    color: "success"
