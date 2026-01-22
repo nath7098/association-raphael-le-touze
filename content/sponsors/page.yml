@@ -1,0 +1,41 @@
+title: "Nos Soutiens"
+description: "Merci à tous ceux qui rendent cette aventure possible"
+badge: "Un immense merci"
+
+intro:
+  title: "Ensemble, nous allons plus loin"
+  description: "Chaque partenaire, chaque soutien, chaque encouragement compte. Grâce à vous, Raphaël peut poursuivre son rêve et représenter l'excellence équestre française. Cette page est dédiée à tous ceux qui croient en ce projet."
+
+# Liste des sponsors/partenaires (pour le bandeau défilant)
+sponsors:
+  - name: "Famille Le Touze"
+    type: "Soutien familial"
+  - name: "Haras du soleil"
+    type: "Partenaire équestre"
+
+# Catégories de soutiens
+categories:
+  - title: "Partenaires Officiels"
+    icon: "i-lucide-star"
+    description: "Nos partenaires qui soutiennent activement le projet"
+    items:
+      - name: "Haras du soleil"
+        description: "Partenaire d'entraînement et de préparation"
+
+  - title: "Soutiens Familiaux & Amis"
+    icon: "i-lucide-heart"
+    description: "Le cercle proche qui croit en ce rêve depuis le début"
+    items:
+      - name: "Famille Le Touze"
+        description: "Soutien inconditionnel depuis toujours"
+      - name: "Les amis"
+        description: "Encouragements, soutien et présence aux compétitions"
+
+thanks:
+  title: "Vous aussi, rejoignez l'aventure"
+  description: "Que vous soyez un particulier, une entreprise ou une organisation, votre soutien peut faire la différence. Ensemble, faisons briller l'équitation française !"
+  cta:
+    label: "Devenir soutien"
+    to: "/soutenir"
+    icon: "i-lucide-heart"
+    color: "success"

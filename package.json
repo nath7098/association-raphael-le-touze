@@ -17,7 +17,8 @@
     "@nuxt/ui": "^4.3.0",
     "better-sqlite3": "^12.6.0",
     "libsql": "^0.5.22",
-    "nuxt": "^4.2.2"
+    "nuxt": "^4.2.2",
+    "nuxt-studio": "1.1.0"
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.12.1",
