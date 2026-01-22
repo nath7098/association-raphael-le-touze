@@ -10,20 +10,8 @@ intro:
 sponsors:
   - name: "Famille Le Touze"
     type: "Soutien familial"
-  - name: "Centre Équestre du Vallon"
+  - name: "Haras du soleil"
     type: "Partenaire équestre"
-  - name: "Écurie des Champions"
-    type: "Partenaire équestre"
-  - name: "Sellerie du Cavalier"
-    type: "Équipementier"
-  - name: "Cabinet Vétérinaire Équin"
-    type: "Santé animale"
-  - name: "Transport Équestre Express"
-    type: "Logistique"
-  - name: "Maréchalerie Martin"
-    type: "Maréchal-ferrant"
-  - name: "Alimentation Équine Pro"
-    type: "Nutrition"
 
 # Catégories de soutiens
 categories:
@@ -31,21 +19,8 @@ categories:
     icon: "i-lucide-star"
     description: "Nos partenaires qui soutiennent activement le projet"
     items:
-      - name: "Centre Équestre du Vallon"
+      - name: "Haras du soleil"
         description: "Partenaire d'entraînement et de préparation"
-      - name: "Sellerie du Cavalier"
-        description: "Équipements et matériel de compétition"
-
-  - title: "Soutiens Techniques"
-    icon: "i-lucide-wrench"
-    description: "Les professionnels qui accompagnent Raphaël au quotidien"
-    items:
-      - name: "Cabinet Vétérinaire Équin"
-        description: "Suivi santé des chevaux"
-      - name: "Maréchalerie Martin"
-        description: "Soins des pieds et ferrure"
-      - name: "Transport Équestre Express"
-        description: "Déplacements vers les compétitions"
 
   - title: "Soutiens Familiaux & Amis"
     icon: "i-lucide-heart"
@@ -53,8 +28,8 @@ categories:
     items:
       - name: "Famille Le Touze"
         description: "Soutien inconditionnel depuis toujours"
-      - name: "Les amis du club"
-        description: "Encouragements et présence aux compétitions"
+      - name: "Les amis"
+        description: "Encouragements, soutien et présence aux compétitions"
 
 thanks:
   title: "Vous aussi, rejoignez l'aventure"

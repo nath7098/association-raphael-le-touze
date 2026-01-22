@@ -15,7 +15,7 @@ export default defineNuxtConfig({
     repository: {
       provider: 'github',
       owner: 'nath7098',
-      repo: 'https://github.com/nath7098/association-raphael-le-touze',
+      repo: 'association-raphael-le-touze',
       branch: 'main'
     }
   },
