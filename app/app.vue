@@ -57,6 +57,10 @@ const navigation = [{
 
       <UNavigationMenu :items="navigation" variant="link" color="success" />
 
+      <template #body>
+        <UNavigationMenu :items="navigation" orientation="vertical" class="-mx-2.5" />
+      </template>
+
       <template #right>
         <UButton
           to="/soutenir"
