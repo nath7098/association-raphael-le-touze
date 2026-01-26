@@ -3,7 +3,11 @@
     "allow": [
       "Bash(npm run dev:*)",
       "Bash(npm install:*)",
-      "Bash(npm uninstall:*)"
+      "Bash(npm uninstall:*)",
+      "mcp__nuxt-ui-remote__get-component",
+      "mcp__nuxt-ui-remote__get-component-metadata",
+      "WebSearch",
+      "WebFetch(domain:ui.nuxt.com)"
     ]
   }
 }
