@@ -21,6 +21,10 @@ categories:
     items:
       - name: "Haras du soleil"
         description: "Partenaire d'entraînement et de préparation"
+      - name: "Breizhline Déco"
+        description: "Sponsor - Décoration intérieur"
+      - name: "Bar de l'Espérance"
+        description: "Sponsor - 141 Rue René Boylesve 37160 Descartes"
 
   - title: "Soutiens Familiaux & Amis"
     icon: "i-lucide-heart"
